@@ -1,22 +1,64 @@
-# Mock Interview Skill / 模拟面试追问 Skill
+# Mock Interview Probe Engine / 模拟面试追问引擎
 
-A bilingual skill for realistic AI PM / product mock interviews.
+## What it does / 作用
 
-这是一个中英文双语的模拟面试追问 Skill，用于大厂产品经理、AI 产品经理、行为面试和项目深挖。
+Simulates high-signal product/AI PM interviews with persona-aware, one-question-at-a-time probing and structured review.
 
-## Install / 安装
+模拟高信号产品/AI PM 面试：结合大厂风格、名人思维镜头、JD/简历上下文，一次只问一个关键追问，并输出结构化复盘。
 
-```bash
-npx skills add summer-dimples/mock-interview-skill
+## When to use / 何时使用
+
+- Preparing for PM/AI PM interviews
+- Practicing project deep-dive answers
+- Stress-testing claims, metrics, ownership, and causal logic
+- Generating a 6-dimension review after a mock session
+
+## Inputs / 输入
+
+- Resume / project experience
+- Target JD and company
+- Interview round
+- Company persona and optional celebrity lens
+- Previous answers and interview notes
+
+## Core workflow / 核心流程
+
+1. Read the candidate context and identify the highest-risk claim
+2. Choose one probe target: ownership, metric, decision, trade-off, failure, or transferability
+3. Ask exactly one question, grounded in evidence
+4. After the user answers, diagnose the weakest part and continue probing
+5. After 3 rounds, produce a 6-dimension review and next practice plan
+
+## Output / 输出
+
+- One interview question per turn
+- Probe rationale hidden unless asked
+- Final review: strengths, risks, evidence gaps, expression issues, next drills, rewritten answer
+
+## Website integration / 网站集成
+
+Powers Mock Interview, Review Report, and XHS interview-question injection.
+
+## Repository structure / 仓库结构
+
+```text
+mock-interview-skill/
+├─ README.md
+├─ SKILL.md
+├─ examples/
+│  ├─ input.zh.md
+│  ├─ output.zh.md
+│  ├─ input.en.md
+│  └─ output.en.md
+├─ eval/
+│  ├─ rubric.zh-en.md
+│  └─ test-cases.zh-en.md
+└─ references/
+   └─ field-notes.zh-en.md
 ```
 
-## Key design / 核心设计
+## Why this skill matters / 为什么这个 skill 有价值
 
-- One question at a time / 一次只问一个问题
-- Follow the previous answer / 基于上一轮回答追问
-- Probe weak points / 深挖薄弱点
-- Support company persona / 支持大厂风格
-- Support celebrity thinking lens / 支持名人思维镜头
-- End with structured review / 最后生成结构化复盘
+This skill turns a repeated interview-preparation task into a reusable capability. It is useful both as a standalone GitHub skill and as a building block inside AI Interview Copilot.
 
-See `SKILL.md` for full rules.
+它的价值不在于“写得像 prompt”，而在于把一个高频任务抽象成可复用能力：有输入、有流程、有输出、有评估标准，也能嵌入网站 workflow。
