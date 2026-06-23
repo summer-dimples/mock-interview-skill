@@ -1,59 +1,25 @@
-# Probe Rubric · 追问与评分 Rubric
+# Probe Rubric / 追问评分尺
 
-## Probe priority / 追问优先级
+## 1. Logic / 逻辑
+- Does the answer follow a clear structure?
+- 是否有清晰链条？
 
-1. Result truth and attribution / 结果真实性与归因
-2. Decision rationale / 决策理由
-3. Logic gap / 逻辑断点
-4. Detail depth / 细节深度
-5. Transferability / 方法迁移
-6. Risk and failure / 风险与失败
-7. User evidence / 用户证据
-8. Technical boundary / 技术边界
+## 2. Ownership / 个人贡献
+- Did the candidate say what they personally did?
+- 是否讲清楚“我做了什么”？
 
----
+## 3. Data and attribution / 数据与归因
+- Did the candidate define metrics and explain causality?
+- 是否有指标定义和因果解释？
 
-## Scoring rubric / 评分维度
+## 4. Product judgment / 产品判断
+- Did the candidate explain trade-offs and user value?
+- 是否讲清取舍和用户价值？
 
-| Dimension | 1 - Weak | 3 - Acceptable | 5 - Strong |
-|---|---|---|---|
-| Communication / 表达 | Vague, long, no structure | Clear but generic | Concise, structured, oral, memorable |
-| Logic / 逻辑 | Jumps from action to result | Mostly coherent | Clear causal chain with tradeoffs |
-| Project depth / 项目深度 | Cannot explain own contribution | Some detail | Can defend exact actions, constraints, decisions |
-| Data / 数据 | No metric or weak attribution | Some metrics | Baseline, attribution, validation, bad cases |
-| Product judgment / 产品判断 | Feature-stacking | Has user/value view | Clear pain, scope, ROI, tradeoff, roadmap |
-| Growth plan / 下一步 | Generic advice | Some next steps | Prioritized 3–7 day plan with practice tasks |
+## 5. AI understanding / AI 理解
+- Did the candidate understand model capability, boundaries, eval, badcases?
+- 是否理解模型能力边界、评测和失败案例？
 
----
-
-## Stronger rephrase template / 更强改写模板
-
-```text
-Original weakness:
-<quote the candidate>
-
-Problem:
-<why this is weak>
-
-Stronger version:
-<My stronger answer would be...>
-
-Why it works:
-<what changed: attribution, structure, specificity, user evidence, or tradeoff>
-```
-
-中文：
-
-```text
-原回答弱点：
-<引用候选人的原话>
-
-问题：
-<为什么弱>
-
-更强版本：
-<更适合面试的表达>
-
-为什么更强：
-<补强了归因、结构、细节、用户证据或权衡>
-```
+## 6. Reflection / 复盘
+- Did the candidate recognize failure and next action?
+- 是否能承认问题并提出改进？
