@@ -1,31 +1,47 @@
-# mock-interview-skill
+# Mock Interview Skill · 真实面试追问引擎
 
-A **Claude Skill** that runs a realistic mock interview with sharp, continuous follow-up
-questioning — the way a real big-tech interviewer drills into your answers, instead of the
-usual "ask 3 questions, accept anything, move on" chatbot behavior.
+A bilingual Claude-style skill that runs realistic mock interviews for AI PM / product / strategy roles.
 
-It makes the model: ask one question at a time, **diagnose the single weakest claim and
-drill it**, catch contradictions across answers, walk the attribution tree on analytical
-questions, sound like a person (not an AI), and finish with a 6-dimension debrief
-(表达 / 逻辑 / 项目 / 数据 / 改进建议 / 下一步计划).
+中英文版模拟面试 Skill，适合 AI 产品经理、产品经理、策略、运营、数据分析等岗位。
 
-## Install
+## What it does / 核心能力
+
+- One question at a time / 一次只问一个问题
+- Drill the weakest claim / 咬住最薄弱主张
+- Catch contradictions / 抓前后矛盾
+- Apply attribution reasoning to analytical answers / 指标与 Case 题进入归因模式
+- Adapt to company persona / 适配大厂风格
+- End with a 6-dimension debrief / 输出 6 维复盘
+
+## Install / 安装
 
 ```bash
 npx skills add <your-github-username>/mock-interview-skill
 ```
 
-## Use it
+## Example prompts / 使用示例
 
-Just say things like:
-- "Act like a Bytedance PM interviewer and grill me on this project: …"
-- "Mock interview me for an AI PM role, business round."
-- "Quiz me on my resume and then tell me how I did."
+```text
+Mock interview me for a Bytedance AI PM business round.
+```
 
-## What's inside
+```text
+像字节 AI 产品经理面试官一样深挖我的项目。
+```
 
-- `SKILL.md` — the probe engine: how to run a session, probe priority, attribution mode
-  for case questions, the "sound human" voice rules, and the post-interview debrief rubric.
+```text
+Grill me on this AI Interview Copilot project and then give me a debrief.
+```
 
----
-Part of the *AI Interview Copilot* project — open-sourcing the **method**, not the data.
+```text
+围绕我的行为故事连续追问 3 轮，然后复盘。
+```
+
+## Files / 文件
+
+- `SKILL.md` — main bilingual probe engine.
+- `references/probe-rubric.zh-en.md` — probe priority and scoring rubric.
+
+## Part of / 项目归属
+
+Part of the AI Interview Copilot project — open-sourcing the interview methodology, not private user data.
